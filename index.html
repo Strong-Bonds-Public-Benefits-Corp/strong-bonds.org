@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
 <title>Strong Bonds Resilience, Inc. — El Paso</title>
-<meta name="description" content="Strong Bonds Resilience, Inc. is the nonprofit heart of Strong Bonds in El Paso — transitional housing, peer support, and community for veterans, students, and survivors." />
+<meta name="description" content="Strong Bonds Resilience, Inc. is the nonprofit heart of Strong Bonds in El Paso — micro-grants for emergency needs, transitional housing, peer support, and community for veterans, students, and survivors." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -75,7 +75,13 @@
   nav.links a{color:var(--ink);text-decoration:none;font-weight:600;padding:9px 12px;border-radius:999px;font-size:.95rem}
   nav.links a:hover{background:var(--tan)}
   .nav-cta{background:var(--ink)!important;color:var(--cream)!important}
-  @media (max-width:760px){ nav.links a:not(.nav-cta){display:none} }
+  .nav-provider{border:1px solid var(--tan-line);background:var(--paper);white-space:nowrap}
+  @media (max-width:760px){
+    .nav{flex-wrap:wrap}
+    nav.links{width:100%;justify-content:flex-end}
+    nav.links a:not(.nav-cta):not(.nav-provider){display:none}
+    nav.links a{padding:8px 12px}
+  }
 
   /* Hero */
   .hero{padding:56px 0 28px;background:
@@ -119,6 +125,7 @@
   .step p{margin:0;color:var(--ink-soft);font-size:.98rem}
   .step .tag{display:inline-block;margin-top:14px;font-size:.8rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold-deep)}
   .arrow-note{text-align:center;color:var(--ink-soft);font-size:.95rem;margin-top:16px}
+  .step a,.arrow-note a{font-weight:700}
 
   /* Programs tabs */
   .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
@@ -139,6 +146,9 @@
   .factbox dt:first-child{margin-top:0}
   .factbox dd{margin:2px 0 0;font-weight:600}
   [hidden]{display:none!important}
+  .portal-notice{margin-top:20px;background:var(--plum-soft);border:1px solid var(--tan-line);border-radius:14px;padding:20px;scroll-margin-top:120px}
+  .portal-notice h4{margin:0 0 8px;font-family:"Fraunces",Georgia,serif;font-size:1.15rem;color:var(--ink)}
+  .portal-notice p{margin:0;color:var(--ink-soft)}
 
   /* Who we serve */
   .serve{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -185,6 +195,7 @@
   footer p{color:var(--ink-soft);font-size:.93rem;margin:6px 0;max-width:52ch}
   footer nav{display:flex;flex-direction:column;gap:6px}
   footer nav a{padding:4px 0;min-height:32px;display:inline-flex;align-items:center}
+  footer nav a.footer-provider{border:1px solid var(--tan-line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;text-decoration:none;width:fit-content;min-height:44px}
   .fineprint{margin-top:24px;padding-top:16px;border-top:1px solid var(--tan-line);font-size:.85rem;color:var(--ink-soft)}
 </style>
 </head>
@@ -204,6 +215,7 @@
       <a href="#who">Who We Serve</a>
       <a href="#journal">Survivor Journal</a>
       <a href="#partners">Partners</a>
+      <a class="nav-provider provider-login-link" href="#provider-portal">Provider Login</a>
       <a class="nav-cta" href="#help">Get Help Now</a>
     </nav>
   </div>
@@ -215,7 +227,7 @@
     <div class="wrap">
       <span class="eyebrow">The nonprofit heart of Strong Bonds</span>
       <h1>Housing to rebuild. <em>Community that stays.</em></h1>
-      <p class="lede">Strong Bonds Resilience, Inc. is building what El Paso survivors, veterans, and students actually need after crisis — a safe place to live, people who understand, and peer support that breaks down the wall between isolation and crisis.</p>
+      <p class="lede">Strong Bonds Resilience, Inc. is building what El Paso survivors, veterans, and students actually need after crisis — a safe place to live, people who understand, and peer support that breaks down the wall between isolation and crisis. Our first work is micro-grants for emergency needs — funded by 10% of Coffee &amp; Connections café profits — while we raise the money to open Sarah’s Place and The Veteran Village.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#programs">Explore our programs</a>
         <a class="btn btn-ghost" href="https://connectionsep.com" target="_blank" rel="noopener">Visit Coffee &amp; Connections →</a>
@@ -224,6 +236,7 @@
         <span class="chip"><b>●</b> Fort Bliss &amp; veterans</span>
         <span class="chip"><b>●</b> UTEP &amp; EPCC students</span>
         <span class="chip"><b>●</b> Survivors in El Paso</span>
+        <span class="chip"><b>10%</b> of café profits fund micro-grants</span>
       </div>
 
       <div class="crisis" id="help">
@@ -247,19 +260,19 @@
         <article class="step">
           <div class="num" aria-hidden="true">1</div>
           <h3>Coffee &amp; Connections El Paso</h3>
-          <p>A trauma-informed café in El Paso — open 6 AM to 10 PM — where Fort Bliss service members, veterans, and college students can gather, work, and be around people who get it.</p>
+          <p>A trauma-informed café in El Paso — open 6 AM to 10 PM — where Fort Bliss service members, veterans, and college students can gather, work, and be around people who get it. <a href="https://connectionsep.com" target="_blank" rel="noopener">Visit Coffee &amp; Connections at connectionsep.com →</a></p>
           <span class="tag">The engine</span>
         </article>
         <article class="step">
           <div class="num" aria-hidden="true">2</div>
           <h3>Revenue with a purpose</h3>
-          <p>Café revenue and community support flow through the Strong Bonds family of companies to fund the nonprofit’s work — so help does not disappear when a grant cycle ends.</p>
+          <p>10% of café profits go to Strong Bonds Resilience, Inc. to fund the nonprofit’s work — starting with micro-grants for emergency needs — so help does not disappear when a grant cycle ends.</p>
           <span class="tag">The fuel</span>
         </article>
         <article class="step">
           <div class="num" aria-hidden="true">3</div>
           <h3>Strong Bonds Resilience, Inc.</h3>
-          <p>Transitional housing, trained peer support, and community programs for people living with PTSD, Military Sexual Trauma, and the effects of Sexual Assault and Domestic Violence.</p>
+          <p>Micro-grants first, then transitional housing as we raise the money to build it — plus trained peer support and community programs for people living with PTSD, Military Sexual Trauma, and the effects of Sexual Assault and Domestic Violence.</p>
           <span class="tag">The mission</span>
         </article>
       </div>
@@ -272,17 +285,51 @@
     <div class="wrap">
       <div class="section-head">
         <div class="kicker">Programs</div>
-        <h2 id="programs-h">Three ways we show up</h2>
-        <p>Built with Icon Builders using 3D-printed construction, and with clinical and community partners across El Paso. Select a program to see how it works.</p>
+        <h2 id="programs-h">How we show up</h2>
+        <p>Micro-grants are our main focus from the beginning — the help we can offer first, while we work to raise the money needed to open The Veteran Village and Sarah’s Place. Select a program to see how it works.</p>
       </div>
 
       <div class="tabs" role="tablist" aria-label="Programs">
-        <button class="tab" role="tab" id="tab-sarah" aria-controls="panel-sarah" aria-selected="true">Sarah’s Place</button>
+        <button class="tab" role="tab" id="tab-micro" aria-controls="panel-micro" aria-selected="true">Micro-Grants</button>
+        <button class="tab" role="tab" id="tab-sarah" aria-controls="panel-sarah" aria-selected="false">Sarah’s Place</button>
         <button class="tab" role="tab" id="tab-village" aria-controls="panel-village" aria-selected="false">The Veteran Village</button>
         <button class="tab" role="tab" id="tab-peer" aria-controls="panel-peer" aria-selected="false">Peer Support</button>
       </div>
 
-      <div class="panel" role="tabpanel" id="panel-sarah" aria-labelledby="tab-sarah">
+      <div class="panel" role="tabpanel" id="panel-micro" aria-labelledby="tab-micro">
+        <div>
+          <h3>Micro-Grants</h3>
+          <p>Small, fast grants for emergency needs — temporary housing, medical treatment, and mental-health costs — for survivors and veterans in the El Paso area. Micro-grants are the main focus of Strong Bonds Resilience from the beginning, while we work to raise the money needed to open The Veteran Village and Sarah’s Place.</p>
+          <p><strong>Grants are up to $2,000, paid directly to the provider.</strong> For example, if Joe needs trauma counseling and Emergent is referring him to a therapist at Rio Bravo, we would pay Rio Bravo directly for the session, up to the $2,000 maximum. Or, in a Domestic Violence situation, we would pay for a flight or bus ticket straight to the airline or the bus company.</p>
+          <p><strong>Grant funding is not ready yet.</strong> Micro-grants are funded by 10% of Coffee &amp; Connections café profits. As we start getting money from the trailer and when the café opens, there will be funding — and it will grow over time. Until then, we are setting the expectation plainly: the program is coming, and the money to fund it is not in place yet.</p>
+          <p><strong>How referrals will work.</strong> If you are a first responder, hospital staff member, a command on Fort Bliss, a police officer, or a member of the clergy and you encounter someone who needs emergency help, you will be able to refer them to us through a secure login portal on this website and in the app. Every user will log in with a username and password, and two-factor authentication (2FA) will be required for all users. There is no referral phone number and no referral form yet — the secure portal is how referrals will be made. Referral through someone already helping means no one has to retell their story to qualify — and no one is ever required to talk about what happened to them.</p>
+          <ul>
+            <li>Emergency help with temporary housing, medical treatment, and mental-health costs</li>
+            <li>Up to $2,000 per grant, paid directly to the provider</li>
+            <li>Referred by first responders, hospital staff, Fort Bliss commands, police officers, and clergy</li>
+            <li>Funded by 10% of café profits — funding is not ready yet; it begins with trailer revenue and the café opening</li>
+            <li>Our main focus while The Veteran Village and Sarah’s Place are being raised and built</li>
+          </ul>
+          <div class="portal-notice" id="provider-portal" tabindex="-1">
+            <h4>Secure Provider Portal — Coming Soon</h4>
+            <p>The secure provider portal is not live yet. When it launches, providers will log in here on the website or in the app with a username and password — with two-factor authentication (2FA) required for all users — to request a micro-grant for someone in their care. There is no referral phone number and no referral form yet.</p>
+          </div>
+        </div>
+        <aside class="factbox" aria-label="Micro-grants at a glance">
+          <h4>At a glance</h4>
+          <dl>
+            <dt>Who</dt><dd>Survivors &amp; veterans with emergency needs</dd>
+            <dt>Amount</dt><dd>Up to $2,000 per grant</dd>
+            <dt>Paid</dt><dd>Directly to the provider</dd>
+            <dt>Covers</dt><dd>Temporary housing, medical treatment, mental-health costs</dd>
+            <dt>Referrals</dt><dd>First responders, hospital staff, Fort Bliss commands, police, clergy — through the secure provider portal (coming soon)</dd>
+            <dt>Funding</dt><dd>10% of café profits</dd>
+            <dt>Status</dt><dd>Funding not ready yet — begins with trailer revenue and the café opening</dd>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-sarah" aria-labelledby="tab-sarah" hidden>
         <div>
           <h3>Sarah’s Place</h3>
           <p>Transitional housing for survivors of Domestic Violence — named for Sarah, the inspiration behind this work. Sarah’s Place gives a survivor and her family 18 to 24 months of stable housing: long enough to heal, work, study, and plan a next chapter without the pressure of a 30-day shelter clock.</p>
@@ -454,6 +501,10 @@
         <p>Strong Bonds Resilience, Inc. is registered, and its 501(c)(3) status is in progress. Until that process is complete, donations just help — they are not tax deductible. We say that plainly on every page rather than imply otherwise.</p>
       </details>
       <details>
+        <summary>How do the micro-grants work, and who can refer someone?</summary>
+        <p>Micro-grants cover emergency needs — temporary housing, medical treatment, and mental-health costs — for survivors and veterans, and they are our main focus from the beginning while we raise the money to open The Veteran Village and Sarah’s Place. Grants are up to $2,000 and are paid directly to the provider — for example, to a therapist for trauma counseling, or straight to an airline or bus company for a flight or bus ticket in a Domestic Violence situation. Grant funding is not ready yet: it will begin as we start getting money from the trailer and when the café opens, funded by 10% of café profits. Referrals will come through first responders, hospital staff, commands on Fort Bliss, police officers, and clergy, using a secure login portal on this website and in the app — username and password, with 2FA required for all users. There is no referral phone number and no form yet; the portal is coming soon.</p>
+      </details>
+      <details>
         <summary>Can I donate online here?</summary>
         <p>Not yet — online giving opens once the nonprofit’s bank account is established. In the meantime, the best way to support the mission is through <a href="https://connectionsep.com" target="_blank" rel="noopener">Coffee &amp; Connections</a>, whose work funds this mission.</p>
       </details>
@@ -485,7 +536,8 @@
         <a href="#programs">Programs</a>
         <a href="#who">Who We Serve</a>
         <a href="#partners">Partners</a>
-        <a href="https://connectionsep.com" target="_blank" rel="noopener">Coffee &amp; Connections →</a>
+        <a class="footer-provider provider-login-link" href="#provider-portal">Provider Login</a>
+        <a href="https://connectionsep.com" target="_blank" rel="noopener">Coffee &amp; Connections — connectionsep.com →</a>
       </nav>
     </div>
     <div class="fineprint">501(c)(3) in progress — donations at this time just help, but are not tax deductible. · Strong Bonds Resilience, Inc. · El Paso, Texas</div>
@@ -504,6 +556,18 @@
       panels[t.id].hidden = !on;
     });
   }
+  function openPortalNotice(){
+    select(tabs[0]);
+    var el = document.getElementById('provider-portal');
+    if(el){
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      setTimeout(function(){ el.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); }, 0);
+    }
+  }
+  Array.prototype.slice.call(document.querySelectorAll('.provider-login-link')).forEach(function(a){
+    a.addEventListener('click', openPortalNotice);
+  });
+  if(window.location.hash === '#provider-portal'){ select(tabs[0]); }
   tabs.forEach(function(t, i){
     t.addEventListener('click', function(){ select(t); });
     t.addEventListener('keydown', function(e){
